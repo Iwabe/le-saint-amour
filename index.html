@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Le Saint Amour | Restaurant Traditionnel à Aigues-Mortes</title>
+    <meta name="description" content="Bienvenue au Saint Amour à Aigues-Mortes. Restaurant traditionnel chaleureux proposant une cuisine maison, des produits frais et des spécialités régionales de Camargue.">
+    <meta name="keywords" content="Le Saint Amour, Aigues-Mortes, restaurant traditionnel Aigues-Mortes, taureau camargue, brandade, cuisine maison, restaurant convivial">
+    <meta name="author" content="Le Saint Amour">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Le Saint Amour | Restaurant Traditionnel à Aigues-Mortes">
+    <meta property="og:description" content="Venez déguster une cuisine maison généreuse dans un cadre chaleureux et convivial au cœur d'Aigues-Mortes.">
+    <meta property="og:image" content="assets/dish_taureau.png">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon & Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Accessibility: Script validation defer -->
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#accueil" id="logo-link">
+                    <span class="logo-main">Le Saint Amour</span>
+                    <span class="logo-sub">Restaurant Traditionnel</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#histoire" class="nav-link">Notre Histoire</a></li>
+                <li><a href="#carte" class="nav-link">Notre Carte</a></li>
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li><a href="#reservation" class="nav-link">Contact & Accès</a></li>
+                <li><a href="#reservation" class="btn-nav-reserve" id="nav-booking-btn">Réserver</a></li>
+            </ul>
+            
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Ouvrir le menu de navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tagline">Cuisine Fait Maison</span>
+                <h1 class="hero-title">Une cuisine maison & généreuse au cœur des remparts</h1>
+                <p class="hero-desc">Dégustez nos plats traditionnels et spécialités de Camargue dans une ambiance chaleureuse. Une table simple et conviviale de 26 couverts à Aigues-Mortes.</p>
+                <div class="hero-cta">
+                    <a href="#reservation" class="btn-primary" id="hero-reserve-btn">Réserver une table</a>
+                    <a href="#carte" class="btn-secondary" id="hero-menu-btn">Voir notre carte</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History / Spirit Section -->
+    <section id="histoire" class="section-padding">
+        <div class="container">
+            <div class="spirit-grid">
+                <div class="spirit-content reveal">
+                    <span class="spirit-tag">Qui sommes-nous</span>
+                    <h2 class="spirit-title">Un accueil chaleureux et convivial</h2>
+                    <p class="spirit-desc">Situé au 5 rue Sadi Carnot, à seulement deux minutes de la célèbre place Saint-Louis, le restaurant <strong>Le Saint Amour</strong> vous propose de passer un agréable moment en famille ou entre amis.</p>
+                    <p class="spirit-desc">Dans notre salle moderne et confortable aux tons bleus et mauves, vous découvrirez un magnifique mur en reliefs géométriques ainsi qu'une grande fresque de cheval de Camargue. C'est dans ce cadre accueillant et original que le chef <strong>Stéphane Doucet</strong> cuisine sous vos yeux.</p>
+                    <div class="spirit-highlight">
+                        "Nous cuisinons uniquement des produits frais de saison pour régaler nos 26 convives à chaque service."
+                    </div>
+                    <p class="spirit-desc">Chez nous, tout est fait maison. Nous sélectionnons nos produits avec soin : viandes de taureau de producteurs locaux, seiches et poissons selon les arrivages de la marée, et desserts gourmands préparés sur place.</p>
+                </div>
+                <div class="spirit-visual reveal">
+                    <img src="assets/dish_taureau.png" alt="Le Pavé de Taureau de Camargue AOP, spécialité maison du Saint Amour">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section id="carte" class="carte-section section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Bon appétit</span>
+                <h2 class="section-title">Notre Carte</h2>
+                <p class="section-desc">Découvrez nos suggestions et nos spécialités maison, préparées au jour le jour avec les produits du marché.</p>
+            </div>
+            
+            <!-- Tabs Menu -->
+            <div class="carte-tabs reveal">
+                <button class="tab-btn active" data-tab="entrees" id="tab-entrees">Entrées</button>
+                <button class="tab-btn" data-tab="plats" id="tab-plats">Plats</button>
+                <button class="tab-btn" data-tab="desserts" id="tab-desserts">Desserts</button>
+                <button class="tab-btn" data-tab="boissons" id="tab-boissons">Boissons & Vins</button>
+            </div>
+            
+            <!-- Grid Entrées (Active by default) -->
+            <div class="menu-grid active" id="grid-entrees">
+                <!-- Item 1 with Image -->
+                <div class="menu-item">
+                    <div class="menu-item-img">
+                        <img src="assets/dish_brandade.png" alt="Piquillos farcis à la brandade de morue">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Piquillos farcis à la Brandade</h3>
+                            <span class="menu-item-price">18 €</span>
+                        </div>
+                        <p class="menu-item-desc">Petits poivrons doux farcis d'une brandade de morue maison émulsionnée à l'huile d'olive, accompagnés de salade verte.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                            <span class="tag-badge local">Produit Local</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Seiche à la Plancha & Persillade</h3>
+                            <span class="menu-item-price">17 €</span>
+                        </div>
+                        <p class="menu-item-desc">Seiche fraîche saisie à la plancha, persillade maison à l'ail et au persil frais, filet de citron.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                            <span class="tag-badge local">Pêche Locale</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Foie Gras de Canard Maison</h3>
+                            <span class="menu-item-price">22 €</span>
+                        </div>
+                        <p class="menu-item-desc">Foie gras de canard maison, confiture de figues locale et pain brioché grillé.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Grid Plats -->
+            <div class="menu-grid" id="grid-plats">
+                <!-- Item 1 with Image -->
+                <div class="menu-item">
+                    <div class="menu-item-img">
+                        <img src="assets/dish_taureau.png" alt="Pavé de taureau de Camargue AOP">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Pavé de Taureau de Camargue</h3>
+                            <span class="menu-item-price">28 €</span>
+                        </div>
+                        <p class="menu-item-desc">Pavé de taureau local (AOP) cuit selon votre convenance, sauce au vin rouge, riz rouge de Camargue bio et petits légumes de saison.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                            <span class="tag-badge local">Terroir</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Souris d'Agneau Confite au Romarin</h3>
+                            <span class="menu-item-price">27 €</span>
+                        </div>
+                        <p class="menu-item-desc">Souris d'agneau cuite doucement pendant 7 heures, jus de cuisson au romarin et purée maison.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Noix de Saint-Jacques Poêlées</h3>
+                            <span class="menu-item-price">29 €</span>
+                        </div>
+                        <p class="menu-item-desc">Noix de Saint-Jacques poêlées, purée de potimarron maison et beurre blanc.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Grid Desserts -->
+            <div class="menu-grid" id="grid-desserts">
+                <!-- Item 1 with Image -->
+                <div class="menu-item">
+                    <div class="menu-item-img">
+                        <img src="assets/dish_fondant.png" alt="Fondant au chocolat à l'ancienne">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Fondant au Chocolat à l'Ancienne</h3>
+                            <span class="menu-item-price">10 €</span>
+                        </div>
+                        <p class="menu-item-desc">Cœur coulant au chocolat noir, servi chaud avec une boule de glace vanille et coulis de framboise.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Assiette de Pélardon des Cévennes AOP</h3>
+                            <span class="menu-item-price">9 €</span>
+                        </div>
+                        <p class="menu-item-desc">Fromage de chèvre traditionnel local servi tiède sur pain grillé avec de la confiture de coing.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge local">Régional</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Café Gourmand</h3>
+                            <span class="menu-item-price">11 €</span>
+                        </div>
+                        <p class="menu-item-desc">Un bon café noir accompagné de trois mini-desserts maison préparés par le chef.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge">Fait Maison</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Grid Boissons -->
+            <div class="menu-grid" id="grid-boissons">
+                <!-- Item 1 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">AOP Languedoc - Terrasses du Larzac</h3>
+                            <span class="menu-item-price">39 €</span>
+                        </div>
+                        <p class="menu-item-desc">Vin rouge régional idéal pour accompagner notre pavé de taureau de Camargue. (La bouteille)</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge local">Régional</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Rosé Gris de Camargue - Domaine Royal de Jarras</h3>
+                            <span class="menu-item-price">28 €</span>
+                        </div>
+                        <p class="menu-item-desc">Le célèbre vin rosé des Sables d'Aigues-Mortes, très frais et fruité. (Bouteille / Verre à 6 €)</p>
+                        <div class="menu-item-tags">
+                            <span class="tag-badge local">Aigues-Mortes</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-item">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Champagne Brut</h3>
+                            <span class="menu-item-price">75 €</span>
+                        </div>
+                        <p class="menu-item-desc">Pour fêter vos petits et grands événements autour d'une bonne table. (Bouteille / Coupe à 12 €)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="carte-note reveal">* Pour toute allergie alimentaire, n'hésitez pas à le signaler à notre équipe lors de votre réservation.</p>
+        </div>
+    </section>
+
+    <section class="feature-cta">
+        <div class="container reveal">
+            <div class="feature-cta-card">
+                <div class="feature-cta-content">
+                    <span class="spirit-tag" style="color: var(--color-gold);">Convivialité</span>
+                    <h2 class="spirit-title" style="color: var(--color-text-light); margin-bottom: 1.5rem;">Une cuisine ouverte</h2>
+                    <p class="spirit-desc" style="color: var(--color-text-light-muted); margin-bottom: 2.2rem;">Au Saint Amour, nous aimons la transparence. Notre cuisine donne directement sur la salle. Installez-vous confortablement sur nos chaises mauves et profitez du spectacle de la préparation de vos plats. Cette cuisine ouverte permet un échange chaleureux et amical avec le chef et toute l'équipe. C'est cela, l'esprit d'un vrai restaurant convivial.</p>
+                    <a href="#reservation" class="btn-primary" style="background-color: var(--color-gold); border-color: var(--color-gold); color: var(--color-bg-dark);">Réserver ma table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="galerie" class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Souvenirs</span>
+                <h2 class="section-title">Galerie Photos</h2>
+                <p class="section-desc">Découvrez en images l'ambiance chaleureuse de notre salle et quelques-uns de nos plats maison.</p>
+            </div>
+            
+            <div class="gallery-grid reveal">
+                <!-- Item 1 -->
+                <div class="gallery-item">
+                    <img src="assets/dish_brandade.png" alt="Piquillos farcis à la brandade dressés pour le service">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-sub">Entrée</span>
+                        <h4 class="gallery-overlay-title">Piquillos à la Brandade</h4>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="gallery-item">
+                    <img src="assets/dish_taureau.png" alt="Pavé de taureau de Camargue et son riz rouge">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-sub">Spécialité</span>
+                        <h4 class="gallery-overlay-title">Taureau de Camargue AOP</h4>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="gallery-item">
+                    <img src="assets/dish_fondant.png" alt="Un délicieux fondant au chocolat coulant et sa glace vanille">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-sub">Dessert</span>
+                        <h4 class="gallery-overlay-title">Fondant au Chocolat</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section id="reservation" class="booking-section section-padding">
+        <div class="container">
+            <div class="booking-grid">
+                
+                <!-- Left: Booking Form -->
+                <div class="booking-card reveal">
+                    <h3 class="spirit-title" style="font-size: 2.2rem; margin-bottom: 0.5rem;">Réserver une Table</h3>
+                    <p class="spirit-desc" style="margin-bottom: 2.2rem;">Notre salle dispose de 26 places. Nous vous conseillons de nous envoyer votre demande de réservation en remplissant ce formulaire.</p>
+                    
+                    <form id="reservation-form">
+                        <div class="booking-form-grid">
+                            <div class="form-group">
+                                <label for="name">Votre Nom complet *</label>
+                                <input type="text" id="name" required placeholder="Jean Dupont" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Numéro de Téléphone *</label>
+                                <input type="tel" id="phone" required placeholder="06 12 34 56 78" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Adresse E-mail *</label>
+                                <input type="email" id="email" required placeholder="jean.dupont@email.com" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Nombre de personnes *</label>
+                                <select id="guests" required class="form-input">
+                                    <option value="1">1 Personne</option>
+                                    <option value="2" selected>2 Personnes</option>
+                                    <option value="3">3 Personnes</option>
+                                    <option value="4">4 Personnes</option>
+                                    <option value="5">5 Personnes</option>
+                                    <option value="6">6 Personnes</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Date souhaitée *</label>
+                                <input type="date" id="date" required class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Heure du repas *</label>
+                                <select id="time" required class="form-input">
+                                    <optgroup label="Midi">
+                                        <option value="12h00">12:00</option>
+                                        <option value="12h30">12:30</option>
+                                        <option value="13h00">13:00</option>
+                                    </optgroup>
+                                    <optgroup label="Soir">
+                                        <option value="19h30" selected>19:30</option>
+                                        <option value="20h00">20:00</option>
+                                        <option value="20h30">20:30</option>
+                                        <option value="21h00">21:00</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="notes">Demandes particulières ou allergies</label>
+                                <textarea id="notes" rows="3" placeholder="Indiquez-nous vos préférences ou allergies si besoin..." class="form-input" style="resize: vertical;"></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="booking-rules-notice">
+                            <div><strong>Rappel chaleureux :</strong> Notre équipe vérifiera notre carnet et validera votre table par e-mail ou téléphone sous quelques minutes.</div>
+                            <div style="font-size: 0.78rem;">* Informations pratiques : Salle non adaptée aux poussettes. Un seul chien éduqué et tenu en laisse accepté par table. Nous ne faisons pas de menu enfant de type frites.</div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Envoyer ma demande</button>
+                    </form>
+                </div>
+                
+                <!-- Right: Details, Hours & Map -->
+                <div class="info-col reveal">
+                    <div>
+                        <!-- Location Info -->
+                        <div class="info-item">
+                            <h3 class="info-title">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Adresse & Accès
+                            </h3>
+                            <div class="info-details">
+                                <p><strong>Le Saint Amour</strong></p>
+                                <p>5 Rue Sadi Carnot</p>
+                                <p>30220 Aigues-Mortes, France</p>
+                                <p style="font-size: 0.88rem; margin-top: 0.5rem; color: var(--color-gold-hover);">* Idéalement situé dans les remparts, à 2 min à pied de la Place Saint-Louis.</p>
+                            </div>
+                        </div>
+
+                        <!-- Hours Info -->
+                        <div class="info-item">
+                            <h3 class="info-title">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                Nos Horaires
+                            </h3>
+                            <div class="info-details">
+                                <p><strong>Midi :</strong> 12h00 – 14h00</p>
+                                <p><strong>Soir :</strong> 19h30 – 21h30</p>
+                                <p style="font-size: 0.88rem; margin-top: 0.5rem;">* Les jours de fermeture varient selon la saison, n'hésitez pas à nous appeler.</p>
+                            </div>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <div class="info-item">
+                            <h3 class="info-title">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                Nous Appeler
+                            </h3>
+                            <div class="info-details">
+                                <p style="font-size: 1.4rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.3rem;">
+                                    <a href="tel:0981179161">09 81 17 91 61</a>
+                                </p>
+                                <p>Nous sommes joignables par téléphone pour réserver ou répondre à vos questions.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Important Policy Statement -->
+                    <div class="important-alert">
+                        <div class="important-alert-title">Charte & Accessibilité</div>
+                        <div class="important-alert-text">
+                            En raison de la disposition historique de notre salle et de son espace restreint, notre établissement ne peut pas accueillir les poussettes et ne propose pas de formules adaptées aux enfants. Merci de votre compréhension.
+                        </div>
+                    </div>
+
+                    <!-- Stylized Vector Map Link -->
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <div class="map-placeholder-icon">📍</div>
+                            <p style="font-weight: 700; font-size: 1rem; margin-bottom: 0.2rem; color: var(--color-text-dark);">Plan des Remparts</p>
+                            <p style="font-size: 0.85rem; color: var(--color-text-muted);">5 Rue Sadi Carnot, Aigues-Mortes</p>
+                            <a href="https://maps.google.com/?q=Le+Saint+Amour+Aigues-Mortes" target="_blank" rel="noopener" class="map-placeholder-btn">Google Maps</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Col 1: Brand -->
+                <div class="footer-col-main">
+                    <div class="logo">
+                        <span class="logo-main">Le Saint Amour</span>
+                        <span class="logo-sub">Restaurant Traditionnel</span>
+                    </div>
+                    <p class="footer-desc">Une table conviviale et généreuse au cœur des remparts d'Aigues-Mortes. Une cuisine maison faite avec passion.</p>
+                </div>
+                
+                <!-- Col 2: Navigation -->
+                <div>
+                    <h4 class="footer-title">Plan du Site</h4>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#histoire">Notre Histoire</a></li>
+                        <li><a href="#carte">Notre Carte</a></li>
+                        <li><a href="#galerie">Galerie Photos</a></li>
+                        <li><a href="#reservation">Contact & Accès</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3: Social & Partners -->
+                <div>
+                    <h4 class="footer-title">Suivez-nous</h4>
+                    <ul class="footer-links" style="margin-bottom: 1.8rem;">
+                        <li><a href="https://instagram.com" target="_blank" rel="noopener" class="social-link">Instagram</a></li>
+                        <li><a href="https://facebook.com" target="_blank" rel="noopener" class="social-link">Facebook</a></li>
+                        <li><a href="https://www.tripadvisor.fr" target="_blank" rel="noopener" class="social-link">TripAdvisor</a></li>
+                    </ul>
+                    <p style="font-size: 0.85rem; line-height: 1.5;">Paiements acceptés : CB, Titres-restaurant, Chèques-vacances, Espèces.</p>
+                </div>
+
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Le Saint Amour Aigues-Mortes. Tous droits réservés.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon">Mentions Légales</a>
+                    <span style="opacity: 0.3;">|</span>
+                    <a href="#" class="social-icon">RGPD & Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
